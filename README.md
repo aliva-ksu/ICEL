@@ -1,5 +1,5 @@
 # ICEL
-Full Paper link: 
+Full Paper link: [Read the extended version (PDF)](Extended_version/Full_paper.pdf)
 
 Dataset Link:
 
